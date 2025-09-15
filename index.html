@@ -1,126 +1,150 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <title>MiniMercado Exemplo</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Seu CSS personalizado -->
+    <link rel="stylesheet" href="src/styles/style.css">
 </head>
 <body>
-    <!-- Cabeçalho -->
-    <header>
-        <table width="100%" bgcolor="#e0e0e0" cellpadding="10">
-            <tr>
-                <td align="left">
-                    <h1 style="margin:0;">MiniMercado Exemplo</h1>
-                </td>
-                <td align="right">
-                    <nav>
-                        <b>
-                        <a href="#">Início</a> |
-                        <a href="#">Produtos</a> |
-                        <a href="#">Serviços</a> |
-                        <a href="#">Contato</a>
-                        </b>
-                    </nav>
-                </td>
-            </tr>
-        </table>
-        <hr>
+    <header class="bg-primary text-white text-center py-4 mb-4">
+        <h1>MiniMercado Exemplo</h1>
+        <p>Seu mercado de bairro online!</p>
     </header>
 
-    <!-- Corpo -->
-    <main align="center">
-        <h2 align="center">Produtos</h2>
-        
-        <section>
-            <h3>Bebidas</h3>
-            <table cellpadding="10" align="center">
-                <tr>
-                    <td align="center">
-                        <img src="src/img/refrigerante.jfif" alt="Refrigerante" width="100"><br>
-                        <b>Refrigerante 2L</b><br>
-                        <font color="green"><b>R$ 7,99</b></font>
-                    </td>
-                    <td align="center">
-                        <img src="src/img/suco.jfif" alt="Suco" width="100"><br>
-                        <b>Suco Natural 1L</b><br>
-                        <font color="green"><b>R$ 5,49</b></font>
-                    </td>
-                </tr>
-            </table>
-        </section>
-        <!-- Categoria 2: Padaria -->
-        <section>
-            <h3>Padaria</h3>
-            <table cellpadding="10" align="center">
-                <tr>
-                    <td align="center">
-                        <img src="src/img/pao.jfif" alt="Pão Francês" width="100"><br>
-                        <b>Pão Francês (kg)</b><br>
-                        <font color="green"><b>R$ 12,00</b></font>
-                    </td>
-                    <td align="center">
-                        <img src="src/img/bolo.jfif" alt="Bolo" width="100"><br>
-                        <b>Bolo de Chocolate</b><br>
-                        <font color="green"><b>R$ 18,00</b></font>
-                    </td>
-                </tr>
-            </table>
-        </section>
-        <!-- Categoria 3: Higiene -->
-        <section>
-            <h3>Higiene</h3>
-            <table cellpadding="10" align="center">
-                <tr>
-                    <td align="center">
-                        <img src="src/img/sabonete.jfif" alt="Sabonete" width="100"><br>
-                        <b>Sabonete 90g</b><br>
-                        <font color="green"><b>R$ 2,50</b></font>
-                    </td>
-                    <td align="center">
-                        <img src="src/img/shampoo.jfif" alt="Shampoo" width="100"><br>
-                        <b>Shampoo 200ml</b><br>
-                        <font color="green"><b>R$ 9,90</b></font>
-                    </td>
-                </tr>
-            </table>
+    <main class="container">
+
+        <!-- Carrossel Bootstrap -->
+        <div class="carousel-container mb-5">
+            <div id="carouselProdutos" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselProdutos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselProdutos" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselProdutos" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselProdutos" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselProdutos" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                    <button type="button" data-bs-target="#carouselProdutos" data-bs-slide-to="5" aria-label="Slide 6"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="src/img/refrigerante.jfif" class="d-block w-100 carousel-img" alt="Refrigerante 2L">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="src/img/pao.jfif" class="d-block w-100 carousel-img" alt="Pão Francês">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="src/img/sabonete.jfif" class="d-block w-100 carousel-img" alt="Sabonete 90g">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="src/img/bolo.jfif" class="d-block w-100 carousel-img" alt="Bolo de Aniversário">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="src/img/shampoo.jfif" class="d-block w-100 carousel-img" alt="Shampoo 400ml">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="src/img/suco.jfif" class="d-block w-100 carousel-img" alt="Suco Natural 1L">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselProdutos" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselProdutos" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Lista de Produtos (exemplo) -->
+        <section class="mb-5">
+            <h2 class="mb-3">Produtos em Destaque</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="src/img/refrigerante.jfif" class="card-img-top" alt="Refrigerante 2L">
+                        <div class="card-body">
+                            <h5 class="card-title">Refrigerante 2L</h5>
+                            <p class="card-text">R$ 7,99</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="src/img/pao.jfif" class="card-img-top" alt="Pão Francês">
+                        <div class="card-body">
+                            <h5 class="card-title">Pão Francês</h5>
+                            <p class="card-text">R$ 0,50 (unidade)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="src/img/sabonete.jfif" class="card-img-top" alt="Sabonete 90g">
+                        <div class="card-body">
+                            <h5 class="card-title">Sabonete 90g</h5>
+                            <p class="card-text">R$ 2,99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-        <h2 align="center">Serviços</h2>
-        <table align="center" border="1" cellpadding="8" cellspacing="0">
-            <tr bgcolor="#f0f0f0">
-                <th>Serviço</th>
-                <th>Valor</th>
-            </tr>
-            <tr>
-                <td>Entrega em domicílio</td>
-                <td>R$ 5,00</td>
-            </tr>
-            <tr>
-                <td>Recarga de celular</td>
-                <td>Valor variável</td>
-            </tr>
-            <tr>
-                <td>Pagamento de contas</td>
-                <td>R$ 2,00 por conta</td>
-            </tr>
-        </table>
+        <!-- Formulário de Cadastro e Agendamento -->
+        <section>
+            <h2 class="mb-3 visually-hidden">Cadastro do Cliente</h2>
+            <form id="cadastroCliente" class="cadastro-bar mb-4 d-flex align-items-center justify-content-between flex-wrap">
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="nome" class="form-label visually-hidden">Nome completo*</label>
+                    <input type="text" class="form-control" id="nome" name="nome" placeholder="Nome completo*" required>
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="endereco" class="form-label visually-hidden">Endereço*</label>
+                    <input type="text" class="form-control" id="endereco" name="endereco" placeholder="Endereço*" required>
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="cpf" class="form-label visually-hidden">CPF*</label>
+                    <input type="text" class="form-control" id="cpf" name="cpf" placeholder="CPF*" required pattern="\d{3}\.\d{3}\.\d{3}-\d{2}">
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="telefone" class="form-label visually-hidden">Telefone*</label>
+                    <input type="tel" class="form-control" id="telefone" name="telefone" placeholder="Telefone*" required>
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="email" class="form-label visually-hidden">E-mail*</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="E-mail*" required>
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="data" class="form-label visually-hidden">Data*</label>
+                    <input type="date" class="form-control" id="data" name="data" required>
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <label for="hora" class="form-label visually-hidden">Horário*</label>
+                    <input type="time" class="form-control" id="hora" name="hora" required>
+                </div>
+                <div class="form-group me-2 mb-2 flex-fill">
+                    <select class="form-select" id="entrega" name="entrega" required>
+                        <option value="" disabled selected>Forma de entrega*</option>
+                        <option value="Retirada">Retirada no local</option>
+                        <option value="Tele-entrega">Tele-entrega</option>
+                    </select>
+                </div>
+                <div class="form-group mb-2">
+                    <button type="submit" class="btn btn-light fw-bold px-4">Cadastrar</button>
+                </div>
+            </form>
+        </section>
     </main>
 
-    <!-- Rodapé -->
-    <footer>
-        <hr>
-        <table width="100%" bgcolor="#e0e0e0" cellpadding="10">
-            <tr>
-                <td align="left">
-                    <small>&copy; 2025 MiniMercado Exemplo. Todos os direitos reservados.</small><br>
-                    <small>Contato: (11) 99999-9999 | email@minimercado.com</small>
-                </td>
-                <td align="right">
-                    <nav>
-                        <a href="#">Início</a> |
-                        <a href="#">Produtos</a> |
-                        <a href="#">Serviços</a> |
-                        <a href="#">Contato</a>
-                    </nav>
-                </td>
-            </tr>
+    <footer class="bg-light text-center py-3 mt-5">
+        <p>&copy; 2025 MiniMercado Exemplo</p>
+    </footer>
+
+    <!-- Bootstrap JS e seu JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/scripts/script.js"></script>
+</body>
+</html>
